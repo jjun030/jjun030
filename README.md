@@ -34,6 +34,17 @@
 
 [상세 보기](./projects/student-council.md) · [GitHub](https://github.com/naverhood-DKU/student-council) · [서비스](https://council.naverhood.cloud)
 
+### [여과시간 (ai-egress-gateway)](./projects/yeogwasigan.md) · 장애 로그를 외부 AI에 안전하게 보내는 반출 게이트웨이
+`2026.09 ~ 2026.12` · 4인 팀 프로젝트 · 정책·권한 백엔드, 시연 인프라 담당
+
+- 장애 구간 로그에서 업무에 필요한 필드만 화이트리스트로 고르고, 민감정보 경고와 사람의 승인을 거쳐 등록된 AI 한 곳으로만 전송
+- 목적지 등급(T0/T1/T2)과 역할·목적으로 판정하는 정책 평가기 구현, 미등록 목적지는 무조건 거부
+- 승인 지문에 등급과 정책 버전을 넣어, 승인 뒤 내용이 바뀌면 전송을 차단 (9개 테스트)
+- 쇼핑몰 로그 실험에서 민감 값 유출 147건(전부 전송) → 0건, 은행 시나리오 필드 33~44개 → 9~10개
+- 학교 클라우드 VM 2대에 게이트웨이와 가상 은행을 배치해 시연
+
+[상세 보기](./projects/yeogwasigan.md) · [GitHub](https://github.com/jjun030/ai-egress-gateway)
+
 ### [peerorum](./projects/peerorum.md) · 같은 학교·학과 학생끼리 스펙을 익명으로 비교하는 서비스
 `2026.07 ~ 2026.09` · 5인 팀 프로젝트 · 백엔드, 배포 담당 · 사용자 약 50명
 
